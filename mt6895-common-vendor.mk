@@ -169,8 +169,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
     vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/WIFI_RAM_CODE_soc7_0_1b_t_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc7_0_1b_t_1.bin \
     vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/conninfra.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/conninfra.cfg \
-    vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/mali_csffw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mali_csffw.bin \
-    vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/mali_csffw_reload.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mali_csffw_reload.bin \
     vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/remoteproc_scp:$(TARGET_COPY_OUT_VENDOR)/firmware/remoteproc_scp \
     vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/soc7_0_ram_bt_1b_t_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_bt_1b_t_1_hdr.bin \
     vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/soc7_0_ram_mcu_1b_t_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_mcu_1b_t_1_hdr.bin \
@@ -181,12 +179,6 @@ PRODUCT_PACKAGES += \
     APUWareApusysServer \
     APUWareHmpServer \
     APUWareUtilsServer \
-    libGLES_meow \
-    libMEOW_data \
-    libMEOW_gift \
-    libMEOW_qt \
-    libMEOW_trace \
-    libGLES_mali \
     android.hardware.gnss-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
     consumerir.common \
@@ -197,7 +189,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
     gralloc.common \
     vendor.mediatek.hardware.pq@2.15-impl \
-    vulkan.mali \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
     vendor.mediatek.hardware.bluetooth.audio@2.2-impl \
@@ -273,9 +264,7 @@ PRODUCT_PACKAGES += \
     libforkexecwrap \
     libformatter_mtk \
     libfvaudio \
-    libged \
     libgpu_aux \
-    libgpud \
     libgralloc_extra \
     libgralloc_metadata \
     libgralloctypes_mtk \
@@ -562,12 +551,10 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_graphics_allocator@4_0-service-mediatek \
-    vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so \
     vendor_lib64_hw_android_hardware_graphics_mapper@4_0-impl-mediatek_so \
     vendor_lib64_hw_gralloc_common_so \
     vendor_lib64_hw_vendor_mediatek_hardware_pq@2_15-impl_so \
-    vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_hw_sensors_mt6895_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
     vendor_lib64_libDR_so \
